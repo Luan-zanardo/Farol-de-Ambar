@@ -1,0 +1,11 @@
+{
+  "name": "farol-de-ambar",
+  "version": "1.0.0",
+  "description": "Farol de Âmbar — Jogo web arcade tático de defesa e resgate com feixe de luz (HTML5 Canvas 2D + Web Audio API).",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/simulation.test.mjs tests/qa-stress.test.mjs",
+    "build:standalone": "node scripts/build-standalone.mjs"
+  }
+}
